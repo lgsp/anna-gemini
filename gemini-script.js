@@ -12,6 +12,16 @@ document.addEventListener('DOMContentLoaded', () => {
         score: document.getElementById('activity-score'),
     };
 
+    // --- INITIALISATION DU SDK TELEGRAM ---
+    // Le client Telegram n'affichera le contenu 
+    // que si cette méthode est appelée.
+    Telegram.WebApp.ready();
+    // Demande à la Mini App de s'agrandir à la 
+    // taille maximale disponible.
+    Telegram.WebApp.expand();
+
+
+
     // --- INTERNATIONALIZATION (i18n) & STRINGS ---
     // Gère toutes les chaînes de texte pour changer la langue facilement
     const strings = {
